@@ -13,4 +13,10 @@
 
 * Tier 3: the J-ISIS database server provides the business data. The J-ISIS database server is listening for request on port 1111, requests and results are passed as messages through TCP/IP.
 
+The document below describes Web-JISIS implementation and the different features offered. Many screen shots to show how you can use it. 
+
 <https://github.com/jcd92410/Web-JISIS/releases/download/V1.0.0/Web-JISIS.10.March.2016.pdf>
+
+This release uses Twitter Bootstrap 3 framework for a better UI and Responsive Web design. User authentication from J-ISIS database server Apache Shiro implementation. 
+
+<https://github.com/jcd92410/Web-JISIS/releases/download/V1.0.0/Web-JISIS3.war>
